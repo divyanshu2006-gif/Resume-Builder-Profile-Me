@@ -1,0 +1,16 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* === Add these new custom layers below the import === */
+@layer base {
+  body {
+    /* A very light gray background for a soft, clean look */
+    background-color: #f8fafc; /* Tailwind bg-slate-50 */
+    color: #334155;            /* Tailwind text-slate-700 */
+  }
+}
+
+/* 
+  We don't need a special component class anymore, 
+  as the white cards with shadows will be styled directly.
+*/
